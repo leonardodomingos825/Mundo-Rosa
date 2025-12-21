@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Rosa</title>
+    <link rel="stylesheet" href="./Css/conteudo.css">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+    <!-- TOPO RODANDO -->
+    <div class="top-bar">
+        <div class="scroll-text">
+        Estamos localizados em Luanda no golf2, contactos para encomendas 938560580 / 957571200. Atendimento: Segunda a Sábado 09:00 - 13:00 | 14:00 - 17:00,
+         entregas em todas as províncias
+        Vendemos e fornecemos todo tipo de produto
+        </div>
+    </div>
+
+    <!-- MENU PRINCIPAL -->
+    <nav class="navbar">
+        <!-- Botão hambúrguer -->
+        <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- MENU DESKTOP -->
+        <div class="menu">
+        <a href="#" data-target="acessorios">Acessórios</a>
+        <a href="#" data-target="bodys">Bodys</a>
+        <a href="#" data-target="calcas">Calças & Blusas</a>
+        <a href="#" data-target="calcados">Calçados</a>
+        <a href="#" data-target="conjuntos">Conjuntos</a>
+        <a href="#" data-target="cropped">Tranças</a>
+        <a href="#" data-target="bolsas">Bolsas e Mochilas</a>
+        <a href="#" data-target="saias">Saias & Shorts</a>
+        <a href="#" data-target="vestidos">Vestidos & Macaquinhos</a>
+        </div>
+
+        <!-- Logo -->
+        <div class="logo"><a href="../index.html"><img src="../Assets/logomundorosa.png" alt="Mundo Rosa"></a></div>
+
+        <!-- Ícones -->
+        <div class="icons">
+        <a href="conteudo.html#loginSection">
+            <i class="fa-regular fa-user"></i>
+        </a>
+        <!-- <i class="fa-solid fa-bag-shopping"></i> -->
+        </div>
+    </nav>
+
+    <!-- MENU MOBILE -->
+    <div class="mobile-menu" id="mobileMenu">
+    <span class="close-btn" id="closeMenu"><i class="fa-solid fa-xmark"></i></span>
+    <a href="#" data-target="acessorios">Acessórios</a>
+    <a href="#" data-target="bodys">Bodys</a>
+    <a href="#" data-target="calcas">Calças & Blusas</a>
+    <a href="#" data-target="calcados">Calçados</a>
+    <a href="#" data-target="conjuntos">Conjuntos</a>
+    <a href="#" data-target="cropped">Tranças</a>
+    <a href="#" data-target="bolsas">Bolsas e Mochilas</a>
+    <a href="#" data-target="saias">Saias & Shorts</a>
+    <a href="#" data-target="vestidos">Vestidos & Macaquinhos</a>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- CONTAINER PRINCIPAL -->
+   <div class="container">
+        <!-- Menu Principal -->
+        <div id="acessorios" class="content-section">
+            <h2 class="titulo">Acessórios</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/acessorio.jpeg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/acessorio1.jpeg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card">
+                <img src="../Assets/acessorio2.jpeg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Bodys --------------------------->
+        <div id="bodys" class="content-section">
+            <h2 class="titulo">Bodys</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/rosandra.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod8.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod7.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Calças --------------------------->
+        <div id="calcas" class="content-section">
+            <h2 class="titulo">Calças & Blusas</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod9.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod4.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Calçados --------------------------->
+        <div id="calcados" class="content-section">
+            <h2 class="titulo">Calçados</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/Tenis4.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/Tenis2.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/Tenis.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Conjuntos --------------------------->
+        <div id="conjuntos" class="content-section">
+            <h2 class="titulo">Conjuntos</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/conjnto.jpeg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/conjnto1.jpeg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/conjnto2.jpeg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Cropped & Blusas --------------------------->
+        <div id="cropped" class="content-section">
+             <h2 class="titulo">Tranças</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/Tranca.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/Tranca1.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card">
+                <img src="../Assets/Tranca2.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="product-card">
+                <img src="../Assets/Tranca3.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Bolsas e Mochilas --------------------------->
+        <div id="bolsas" class="content-section">
+            <h2 class="titulo">Bolsas e Mochilas</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+            <!-- Produto 1 -->
+            <div class="product-card">
+            <img src="../Assets/bolsa.jpeg" alt="Vestido Floral">
+            <div class="overlay">
+                <h3>Vestido Floral</h3>
+                <p>Leve e elegante para ocasiões especiais.</p>
+                <span class="price">R$119,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+            <img src="../Assets/bolsa1.jpeg" alt="Bolsa Rosa">
+            <div class="overlay">
+                <h3>Bolsa Rosa</h3>
+                <p>Bolsa versátil para o dia a dia.</p>
+                <span class="price">R$89,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Rosa!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 1 -->
+            <div class="product-card">
+            <img src="../Assets/bolsa2.jpeg" alt="Vestido Floral">
+            <div class="overlay">
+                <h3>Vestido Floral</h3>
+                <p>Leve e elegante para ocasiões especiais.</p>
+                <span class="price">R$119,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+            <img src="../Assets/bolsa4.jpg" alt="Bolsa Rosa">
+            <div class="overlay">
+                <h3>Bolsa Rosa</h3>
+                <p>Bolsa versátil para o dia a dia.</p>
+                <span class="price">R$89,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Rosa!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+            <!-- Produto 1 -->
+            <div class="product-card">
+            <img src="../Assets/rosaprod2.jpg" alt="Vestido Floral">
+            <div class="overlay">
+                <h3>Vestido Floral</h3>
+                <p>Leve e elegante para ocasiões especiais.</p>
+                <span class="price">R$119,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+            <img src="../Assets/rosaprod.jpg" alt="Bolsa Rosa">
+            <div class="overlay">
+                <h3>Bolsa Rosa</h3>
+                <p>Bolsa versátil para o dia a dia.</p>
+                <span class="price">R$89,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Rosa!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            </div>
+
+            </div>
+        </div>
+        <!---------------------- Saias & Shorts --------------------------->
+        <div id="saias" class="content-section">
+            <h2 class="titulo">Saias & Shorts</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod7.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+        <!---------------------- Vestidos & Macaquinhos --------------------------->
+        <div id="vestidos" class="content-section">
+            <h2 class="titulo">Vestidos & Macaquinhos</h2>
+            <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+            <div class="produtos-destaque">
+                <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod8.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod8.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card">
+                <img src="../Assets/rosaprod11.jpg" alt="Vestido Floral">
+                <div class="overlay">
+                    <h3>Vestido Floral</h3>
+                    <p>Leve e elegante para ocasiões especiais.</p>
+                    <span class="price">R$119,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                    target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                    </a>
+                </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Apoio ao Cliente -->
+         <!------------------------------------ Sobre Nós ------------------------------------>
+        <div id="sobre" class="content-section">
+            <h2 class="titulo">Sobre Nós</h2>
+
+            <p>Somos uma empresa multifacetada que oferece uma ampla gama de produtos e serviços, 
+                desde moda e acessórios até beleza e delícias. Nossa missão é trazer conveniência
+                 e qualidade para a vida dos nossos clientes, com entregas rápidas e eficientes em
+                  todo o país.</p>
+
+            <p>Nossa empresa é uma plataforma de comércio eletrônico que conecta você a uma variedade
+                 de produtos e serviços, desde roupas e calçados até serviços de cabeleireiro e pastelaria.
+                  Estamos aqui para tornar sua vida mais fácil e divertida.</p>
+
+            <h3 class="sobretitulo">Missão</h3>
+
+            <p>Nossa missão é fornecer produtos e serviços que atendam às necessidades e expectativas dos nossos clientes,
+                 com entregas rápidas e eficientes em todo o país. Estamos comprometidos em construir relacionamentos duradouros
+                  com nossos clientes e parceiros, e em ser uma empresa confiável e inovadora.</p>
+            
+            <h3 class="sobretitulo">Missão</h3>
+
+            <p>Nossa visão é ser a empresa líder em comércio eletrônico em Angola, oferecendo produtos
+                 e serviços de alta qualidade e criando uma experiência de compra única e personalizada
+                  para nossos clientes. Queremos ser reconhecidos como uma empresa inovadora e confiável,
+                   que traz soluções criativas e eficazes para as necessidades dos nossos clientes.</p>
+
+        </div>
+        <!------------------------------------ Emtre e contacto ------------------------------------>
+        <div id="contato" class="content-section">
+            <h1 class="titulo">Emtre e contacto</h1>
+
+            <!-- ===== FORMULÁRIO DE CONTATO ===== -->
+            <section class="contato-section">
+            <div class="contato-container">
+                <p class="descricao-contato">
+                Tem dúvidas, sugestões ou deseja falar com nossa equipe?  
+                Preencha o formulário abaixo e retornaremos o mais rápido possível.
+                </p>
+
+                <form class="form-contato">
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="Digite seu telefone">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+            </section>
+
+        </div>
+        <!------------------------------------ Política de Envio e Entrega ------------------------------------>
+        <div id="politica-envio" class="content-section">
+            <h2 class="titulo">Política de Envio e Entrega</h2>
+
+            <p>Oferecemos entregas rápidas e eficientes em todo o território angolano,
+                 garantindo que nossos produtos cheguem até você de forma segura e no prazo estabelecido.
+            </p>
+
+            <h3 class="sobretitulo">Prazo de entrega:</h3>
+
+            <p>O prazo de entrega varia de acordo com a localização e o tipo de produto. Nossa equipe estará
+                 sempre em contato para informar sobre o status da entrega.
+            </p>
+
+            <h3 class="sobretitulo">Custo de envio</h3>
+
+            <p>O custo de envio é calculado com base na localização e no peso do produto. Nossa equipe estará
+                 sempre disponível para informar sobre o custo de envio antes da finalização da compra.
+            </p>
+            
+            <h3 class="sobretitulo">Acompanhamento da entrega:</h3>
+
+            <p> Você poderá acompanhar o status da sua entrega através do nosso site ou aplicativo, garantindo
+                 que você esteja sempre informado sobre o andamento da entrega.
+            </p>
+        </div>
+        <!------------------------------------ Formas de Pagamento e Envio ------------------------------------>
+        <div id="formas-pagamento" class="content-section">
+            <h2 class="titulo">Formas de Pagamento e Envio</h2>
+
+            <p>No <strong>Mundo Rosa!</strong>, oferecemos opções práticas e seguras de pagamento, além de um processo de envio rápido e eficiente para todo o território angolano. Nosso objetivo é garantir que a sua compra seja simples, transparente e confiável.</p>
+
+            <h3 class="sobretitulo">Formas de Pagamento</h3>
+            <p>Disponibilizamos as seguintes formas de pagamento para maior comodidade:</p>
+            <ul>
+            <li><strong>Express:</strong> Pagamento digital rápido e seguro via plataformas como Unitel Money e outros serviços de carteiras eletrônicas.</li>
+            <li><strong>Transferência Bancária:</strong> Você poderá efetuar o pagamento diretamente em nossa conta bancária. Os dados serão informados no momento da compra.</li>
+            <li><strong>Pagamento em Dinheiro (Cash):</strong> Aceitamos pagamentos em espécie no ato da entrega, de forma simples e direta.</li>
+            </ul>
+
+            <h3 class="sobretitulo">Envio e Entrega</h3>
+            <p>Oferecemos entregas rápidas em todo o território nacional, garantindo que seu pedido chegue em segurança e no prazo combinado.</p>
+
+            <h3 class="sobretitulo">Prazo de Entrega</h3>
+            <p>O prazo de entrega varia de acordo com a localização e o tipo de produto. Nossa equipe estará em constante contato para atualizar o status do seu pedido.</p>
+
+            <h3 class="sobretitulo">Custo de Envio</h3>
+            <p>O custo de envio é calculado de acordo com o peso do produto e a localização do cliente. Informamos o valor final antes da confirmação da compra.</p>
+
+            <h3 class="sobretitulo">Acompanhamento</h3>
+            <p>Após a finalização da compra, você poderá acompanhar o andamento da sua entrega diretamente em nosso site ou aplicativo, garantindo transparência e segurança durante todo o processo.</p>
+
+        </div>
+        <!------------------------------------ Políticas de Reembolso, Devolução e Trocas ------------------------------------>
+
+        <div id="politica-reembolso" class="content-section">
+            <h2 class="titulo">Políticas de Reembolso, Devolução e Trocas</h2>
+
+
+            <h3 class="sobretitulo">Prazo de devolução:</h3>
+
+            <p>
+                 O cliente tem [X] dias para solicitar a devolução ou troca do produto após a entrega.
+            </p>
+
+            
+            <h3 class="sobretitulo">Condições de devolução:</h3>
+            
+            <p>
+               O produto deve estar em seu estado original, com todas as etiquetas e embalagens intactas.
+            </p>
+
+            <h3 class="sobretitulo">Procedimento de devolução:</h3>
+            
+            <p>
+               O cliente deve entrar em contato com nossa equipe de suporte para solicitar a devolução ou troca do produto.
+                Nossa equipe irá fornecer instruções sobre como proceder.
+
+            </p>
+
+            <h3 class="sobretitulo">Reembolso:</h3>
+            
+            <p>
+               O reembolso será feito no prazo de [X] dias após a confirmação da devolução do produto
+            </p>
+
+            <h3 class="sobretitulo">Troca: </h3>
+            
+            <p>
+                Se o cliente desejar trocar o produto, podemos oferecer uma troca por outro produto de igual ou maior valor,
+                 com pagamento da diferença se necessário
+            </p>
+        </div>
+        <!------------------------------------ Política de Cookies ------------------------------------>
+        <div id="cookies" class="content-section">
+            <h2 class="titulo">Política de Cookies</h2>
+
+            <p>Utilizamos cookies para melhorar sua experiência de navegação em nosso site, personalizar conteúdos e analisar o tráfego. 
+            Esses pequenos arquivos são armazenados em seu dispositivo e nos ajudam a oferecer um serviço mais eficiente e personalizado.</p>
+
+            <h3 class="sobretitulo">O que são cookies?</h3>
+            <p>Cookies são arquivos de texto simples armazenados no navegador do usuário que permitem identificar preferências, 
+            melhorar a navegação e oferecer promoções relevantes de acordo com seus interesses.</p>
+
+            <h3 class="sobretitulo">Como utilizamos os cookies</h3>
+            <p>Usamos cookies para:
+            <br>• Lembrar suas preferências e configurações.
+            <br>• Melhorar a performance do site.
+            <br>• Oferecer conteúdos e anúncios personalizados.
+            <br>• Analisar o comportamento de navegação e otimizar a experiência do usuário.
+            </p>
+
+            <h3 class="sobretitulo">Gerenciamento de cookies</h3>
+            <p>Você pode gerenciar ou desativar os cookies diretamente nas configurações do seu navegador. 
+            No entanto, ao desativar alguns cookies, certas funcionalidades do site podem ficar limitadas.</p>
+
+        </div>
+        <!------------------------------------ Política de Privacidade ------------------------------------>
+        <div id="privacidade" class="content-section">
+            <h2 class="titulo">Política de Privacidade</h2>
+
+            <p>Levamos a sua privacidade a sério. Este documento descreve como coletamos, utilizamos e protegemos 
+            as informações pessoais fornecidas durante sua experiência em nossa plataforma.</p>
+
+            <h3 class="sobretitulo">Coleta de informações</h3>
+            <p>Podemos coletar informações como: nome, e-mail, telefone, endereço de entrega e dados de pagamento, 
+            sempre que você realizar um cadastro ou uma compra em nosso site.</p>
+
+            <h3 class="sobretitulo">Uso das informações</h3>
+            <p>As informações coletadas são utilizadas para:
+            <br>• Processar pedidos e entregas.
+            <br>• Fornecer suporte ao cliente.
+            <br>• Enviar notificações sobre promoções e novidades (quando autorizado).
+            <br>• Garantir maior segurança em suas transações.
+            </p>
+
+            <h3 class="sobretitulo">Proteção dos dados</h3>
+            <p>Adotamos medidas técnicas e administrativas para proteger seus dados pessoais contra acessos não autorizados, 
+            alterações, divulgações ou destruição.</p>
+
+            <h3 class="sobretitulo">Compartilhamento de informações</h3>
+            <p>Não vendemos nem alugamos seus dados a terceiros. O compartilhamento só ocorre quando necessário para processar pagamentos, 
+            realizar entregas ou cumprir exigências legais.</p>
+
+        </div>
+        <!------------------------------------ Termos & Condiçõe ------------------------------------>
+        <div id="termos" class="content-section">
+            <h2 class="titulo">Termos & Condições</h2>
+
+            <p>Estes Termos e Condições regulam o uso do nosso site e a compra de produtos e serviços oferecidos. 
+            Ao acessar e utilizar nossa plataforma, você concorda com todas as condições descritas abaixo.</p>
+
+            <h3 class="sobretitulo">Uso da plataforma</h3>
+            <p>O usuário se compromete a utilizar o site apenas para fins legais, respeitando as normas de conduta, 
+            não realizando atividades que possam comprometer a segurança ou o funcionamento da plataforma.</p>
+
+            <h3 class="sobretitulo">Compras e pagamentos</h3>
+            <p>Ao realizar uma compra, o usuário deve fornecer informações corretas e atualizadas. 
+            As formas de pagamento aceitas são: Express, transferências bancárias e pagamento em dinheiro no ato da entrega (cash).</p>
+
+            <h3 class="sobretitulo">Entregas</h3>
+            <p>As entregas são realizadas em todo o território angolano, conforme prazos e custos informados durante a compra. 
+            Nos reservamos o direito de atualizar valores e prazos sempre que necessário.</p>
+
+            <h3 class="sobretitulo">Limitação de responsabilidade</h3>
+            <p>Não nos responsabilizamos por problemas decorrentes de mau uso dos produtos adquiridos, 
+            atrasos ocasionados por fatores externos (como greves, desastres naturais ou problemas logísticos) 
+            ou informações incorretas fornecidas pelo cliente.</p>
+
+            <h3 class="sobretitulo">Alterações nos termos</h3>
+            <p>Podemos modificar estes Termos e Condições a qualquer momento, sempre com publicação atualizada em nosso site. 
+            Recomendamos que o usuário consulte esta página regularmente.</p>
+
+        </div>
+<!------------------------------------ Div de logar ------------------------------------>
+
+        <!-- LOGIN & CADASTRO -->
+        <div id="loginSection" class="section hidden">
+
+        <div class="auth-container">
+
+            <!-- Login -->
+            <div id="loginForm" class="form-auth active">
+            <h2 class="titulo-auth">Início de Sessão</h2>
+            <p class="descricao-auth">Entre com seus dados para acessar sua conta.</p>
+
+            <form class="form-auth-content">
+                <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" placeholder="Digite seu email" required>
+                </div>
+
+                <div class="form-group">
+                <label for="loginSenha">Senha</label>
+                <input type="password" id="loginSenha" placeholder="Digite sua senha" required>
+                </div>
+
+                <button type="submit" class="btn-auth">Entrar</button>
+            </form>
+
+            <p class="toggle-text">Não tem conta? 
+                <a href="#" id="showRegister">Cadastre-se</a>
+            </p>
+            </div>
+
+            <!-- Cadastro -->
+            <div id="registerForm" class="form-auth">
+            <h2 class="titulo-auth">Criar Conta</h2>
+            <p class="descricao-auth">Preencha os dados abaixo para se cadastrar.</p>
+
+            <form class="form-auth-content">
+                <div class="form-group">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="form-group">
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail" placeholder="Digite seu email" required>
+                </div>
+
+                <div class="form-group">
+                <label for="registerSenha">Senha</label>
+                <input type="password" id="registerSenha" placeholder="Crie uma senha" required>
+                </div>
+
+                <div class="form-group">
+                <label for="registerConfirmSenha">Confirmar Senha</label>
+                <input type="password" id="registerConfirmSenha" placeholder="Confirme sua senha" required>
+                </div>
+
+                <button type="submit" class="btn-auth">Cadastrar</button>
+            </form>
+
+            <p class="toggle-text">Já tem conta? 
+                <a href="#" id="showLogin">Entrar</a>
+            </p>
+            </div>
+
+        </div>
+
+        </div>
+
+
+        <!-- Seção de Utilizador Logado -->
+        <div id="userSection" class="content-section hidden">
+        <div class="container">
+            <h2 class="titulo">Área do Utilizador</h2>
+
+            <!-- Informações do Utilizador -->
+            <div class="user-info">
+            <p><strong>Nome:</strong> <span id="userNome"></span></p>
+            <p><strong>E-mail:</strong> <span id="userEmail"></span></p>
+            <p><strong>Número de Utilizador:</strong> <span id="userNumero"></span></p>
+            </div>
+
+            <hr style="margin: 25px 0; border: none; border-top: 1px solid #ddd;">
+
+            <!-- Formulário de Mensagem -->
+            <form id="mensagemForm" class="form-info">
+            <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+            </form>
+        </div>
+        </div>
+
+
+
+    </div>
+
+
+
+        <footer class="footer">
+        <div class="containerfoot">
+        <!-- Logo + Redes -->
+        <div class="footer-col">
+            <img src="../Assets/logomundorosa.png" alt="Mundo Rosa" class="logo">
+            <div class="social-icons">
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+
+        <!-- Apoio ao Cliente -->
+        <!-- Apoio ao Cliente no rodapé -->
+        <div class="footer-col">
+        <h4>Apoio ao Cliente</h4>
+        <ul>
+            <li><a href="conteudo.html#sobre">Sobre Nós</a></li>
+            <li><a href="conteudo.html#contato">Entre em Contato</a></li>
+            <li><a href="conteudo.html#politica-envio">Política de Envio e Entrega</a></li>
+            <li><a href="conteudo.html#formas-pagamento">Formas de Pagamento e Envio</a></li>
+            <li><a href="conteudo.html#politica-reembolso">Políticas de Reembolso, Devolução e Trocas</a></li>
+            <li><a href="conteudo.html#cookies">Política de Cookies</a></li>
+            <li><a href="conteudo.html#privacidade">Política de Privacidade</a></li>
+            <li><a href="conteudo.html#termos">Termos & Condições</a></li>
+        </ul>
+        </div>
+
+        <!-- MENU FOOTER -->
+        <div class="footer-col">
+        <h4>Menu Principal</h4>
+        <ul>
+            <li><a href="#" data-target="acessorios">Acessórios</a></li>
+            <li><a href="#" data-target="bodys">Bodys</a></li>
+            <li><a href="#" data-target="calcas">Calças & Blusas</a></li>
+            <li><a href="#" data-target="calcados">Calçados</a></li>
+            <li><a href="#" data-target="conjuntos">Conjuntos</a></li>
+            <li><a href="#" data-target="cropped">Tranças</a></li>
+            <li><a href="#" data-target="bolsas">Bolsas e Mochilas</a></li>
+            <li><a href="#" data-target="saias">Saias & Shorts</a></li>
+            <li><a href="#" data-target="vestidos">Vestidos & Macaquinhos</a></li>
+        </ul>
+        </div>
+
+        <!-- Sobre Nós -->
+        <div class="footer-col">
+            <h4>Sobre Nós</h4>
+            <p>
+            Celebramos a beleza única de todas as mulheres, oferecendo peças que vão desde o casual até ao sofisticado.
+            </p>
+            <p>
+            Acreditamos que a moda é uma expressão pessoal, e estamos aqui para ajudar cada cliente a encontrar seu estilo autêntico.
+            </p>
+            <p><i class="fa-regular fa-clock"></i> Atendimento: Segunda a Sábado 09:00 - 13:00 | 14:00 - 17:00</p>
+            <p><i class="fa-solid fa-envelope"></i> Email: info@marea-boutique.com</p>
+        </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Mundo Rosa. Your style deserves better.</p>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./Js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Rosa</title>
+    <link rel="stylesheet" href="./Front-End/Css/stely.css">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+    <!-- TOPO RODANDO -->
+    <div class="top-bar">
+        <div class="scroll-text">
+        Estamos localizados em Luanda no golf2, contactos para encomendas 938560580 / 957571200. Atendimento: Segunda a Sábado 09:00 - 13:00 | 14:00 - 17:00,
+         entregas em todas as províncias
+        Vendemos e fornecemos todo tipo de produto
+        </div>
+    </div>
+
+    <!-- MENU PRINCIPAL -->
+    <nav class="navbar">
+        <!-- Botão hambúrguer -->
+        <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- MENU DESKTOP -->
+        <div class="menu">
+        <a href="#" data-target="acessorios">Acessórios</a>
+        <a href="#" data-target="bodys">Bodys</a>
+        <a href="#" data-target="calcas">Calças & Blusas</a>
+        <a href="#" data-target="calcados">Calçados</a>
+        <a href="#" data-target="conjuntos">Conjuntos</a>
+        <a href="#" data-target="cropped">Tranças</a>
+        <a href="#" data-target="bolsas">Bolsas e Mochilas</a>
+        <a href="#" data-target="saias">Saias & Shorts</a>
+        <a href="#" data-target="vestidos">Vestidos & Macaquinhos</a>
+        </div>
+
+        <!-- Logo -->
+        <div class="logo"><img src="./Assets/logomundorosa.png" alt="Mundo Rosa"></div>
+
+        <!-- Ícones -->
+        <div class="icons">
+        <a href="./Front-End/conteudo.html#loginSection">
+            <i class="fa-regular fa-user"></i>
+        </a>
+        <!-- <i class="fa-solid fa-bag-shopping"></i> -->
+        </div>
+    </nav>
+
+    <!-- MENU MOBILE -->
+    <div class="mobile-menu" id="mobileMenu">
+    <span class="close-btn" id="closeMenu"><i class="fa-solid fa-xmark"></i></span>
+    <a href="#" data-target="acessorios">Acessórios</a>
+    <a href="#" data-target="bodys">Bodys</a>
+    <a href="#" data-target="calcas">Calças & Blusas</a>
+    <a href="#" data-target="calcados">Calçados</a>
+    <a href="#" data-target="conjuntos">Conjuntos</a>
+    <a href="#" data-target="cropped">Tranças</a>
+    <a href="#" data-target="bolsas">Bolsas e Mochilas</a>
+    <a href="#" data-target="saias">Saias & Shorts</a>
+    <a href="#" data-target="vestidos">Vestidos & Macaquinhos</a>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <div class="container">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide"><img src="./Assets/rosa.jpg" alt="Produto 1"></div>
+            <div class="swiper-slide"><img src="./Assets/vestido1.jpeg" alt="Produto 2"></div>
+            <div class="swiper-slide"><img src="./Assets/bolsa.jpeg" alt="Produto 3"></div>
+            <div class="swiper-slide"><img src="./Assets/bolsa1.jpeg" alt="Produto 4"></div>
+            </div>
+
+            <!-- Botões de navegação -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+            <!-- Paginação -->
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <!-- SEÇÃO DE PRODUTOS EM DESTAQUE -->
+        <div class="produtos-destaque">
+        <h2>Destaques</h2>
+
+        <div class="products-grid">
+            <!-- Produto 1 -->
+            <div class="product-card">
+            <img src="./Assets/rosandra.jpg" alt="Vestido Floral">
+            <div class="overlay">
+                <h3>Vestido Floral</h3>
+                <p>Leve e elegante para ocasiões especiais.</p>
+                <span class="price">R$119,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod4.jpg" alt="Bolsa Rosa">
+            <div class="overlay">
+                <h3>Bolsa Rosa</h3>
+                <p>Bolsa versátil para o dia a dia.</p>
+                <span class="price">R$89,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Rosa!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod1.jpg" alt="Vestido Preto">
+            <div class="overlay">
+                <h3>Vestido Preto</h3>
+                <p>Clássico e atemporal para todos os momentos.</p>
+                <span class="price">R$139,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Preto!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 4 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod8.jpg" alt="Bolsa Pequena">
+            <div class="overlay">
+                <h3>Bolsa Pequena</h3>
+                <p>Compacta e estilosa, ideal para eventos.</p>
+                <span class="price">R$99,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Pequena!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 1 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod5.jpg" alt="Vestido Floral">
+            <div class="overlay">
+                <h3>Vestido Floral</h3>
+                <p>Leve e elegante para ocasiões especiais.</p>
+                <span class="price">R$119,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod9.jpg" alt="Bolsa Rosa">
+            <div class="overlay">
+                <h3>Bolsa Rosa</h3>
+                <p>Bolsa versátil para o dia a dia.</p>
+                <span class="price">R$89,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Rosa!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod2.jpg" alt="Vestido Preto">
+            <div class="overlay">
+                <h3>Vestido Preto</h3>
+                <p>Clássico e atemporal para todos os momentos.</p>
+                <span class="price">R$139,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Preto!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 1 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod11.jpg" alt="Vestido Floral">
+            <div class="overlay">
+                <h3>Vestido Floral</h3>
+                <p>Leve e elegante para ocasiões especiais.</p>
+                <span class="price">R$119,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Floral!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+            <img src="./Assets/rosaprod6.jpg" alt="Bolsa Rosa">
+            <div class="overlay">
+                <h3>Bolsa Rosa</h3>
+                <p>Bolsa versátil para o dia a dia.</p>
+                <span class="price">R$89,90</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20na%20Bolsa%20Rosa!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="product-card">
+            <img src="./Assets/Tranca.jpg" alt="Vestido Preto">
+            <div class="overlay">
+                <h3>Vestido Preto</h3>
+                <p>Clássico e atemporal para todos os momentos.</p>
+                <span class="price">R$139,99</span>
+                <a href="https://wa.me/5500000000000?text=Olá,%20tenho%20interesse%20no%20Vestido%20Preto!" 
+                target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Comprar via WhatsApp
+                </a>
+            </div>
+            </div>
+
+        </div>
+        </div>
+
+    </div>
+
+
+        <footer class="footer">
+        <div class="containerfoot">
+        <!-- Logo + Redes -->
+        <div class="footer-col">
+            <img src="./Assets/logomundorosa.png" alt="Mundo Rosa" class="logo">
+            <div class="social-icons">
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+
+        <!-- Apoio ao Cliente no rodapé -->
+        <div class="footer-col">
+        <h4>Apoio ao Cliente</h4>
+        <ul>
+            <li><a href="./Front-End/conteudo.html#sobre">Sobre Nós</a></li>
+            <li><a href="./Front-End/conteudo.html#contato">Entre em Contato</a></li>
+            <li><a href="./Front-End/conteudo.html#politica-envio">Política de Envio e Entrega</a></li>
+            <li><a href="./Front-End/conteudo.html#formas-pagamento">Formas de Pagamento e Envio</a></li>
+            <li><a href="./Front-End/conteudo.html#politica-reembolso">Políticas de Reembolso, Devolução e Trocas</a></li>
+            <li><a href="./Front-End/conteudo.html#cookies">Política de Cookies</a></li>
+            <li><a href="./Front-End/conteudo.html#privacidade">Política de Privacidade</a></li>
+            <li><a href="./Front-End/conteudo.html#termos">Termos & Condições</a></li>
+        </ul>
+        </div>
+
+        <!-- MENU FOOTER -->
+        <div class="footer-col">
+        <h4>Menu Principal</h4>
+        <ul>
+            <li><a href="#" data-target="acessorios">Acessórios</a></li>
+            <li><a href="#" data-target="bodys">Bodys</a></li>
+            <li><a href="#" data-target="calcas">Calças & Blusas</a></li>
+            <li><a href="#" data-target="calcados">Calçados</a></li>
+            <li><a href="#" data-target="conjuntos">Conjuntos</a></li>
+            <li><a href="#" data-target="cropped">Tranças</a></li>
+            <li><a href="#" data-target="bolsas">Bolsas e Mochilas</a></li>
+            <li><a href="#" data-target="saias">Saias & Shorts</a></li>
+            <li><a href="#" data-target="vestidos">Vestidos & Macaquinhos</a></li>
+        </ul>
+        </div>
+
+        <!-- Sobre Nós -->
+        <div class="footer-col">
+            <h4>Sobre Nós</h4>
+            <p>
+            Celebramos a beleza única de todas as mulheres, oferecendo peças que vão desde o casual até ao sofisticado.
+            </p>
+            <p>
+            Acreditamos que a moda é uma expressão pessoal, e estamos aqui para ajudar cada cliente a encontrar seu estilo autêntico.
+            </p>
+            <p><i class="fa-regular fa-clock"></i> Atendimento: Segunda a Sábado 09:00 - 13:00 | 14:00 - 17:00</p>
+            <p><i class="fa-solid fa-envelope"></i> Email: info@marea-boutique.com</p>
+        </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Mundo Rosa. Your style deserves better.</p>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./Front-End/Js/script.js"></script>
+</body>
+</html>
